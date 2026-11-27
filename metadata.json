@@ -1,0 +1,6 @@
+{
+  "name": "KabadiConnect",
+  "description": "Smart India Hackathon prototype connecting households with local scrap collectors (Kabadiwalas) for scheduled pickups, scrap verification, instant payments, recycling tracking, and upcycled product exchanges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
